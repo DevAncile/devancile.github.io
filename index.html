@@ -1,471 +1,200 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-	<title>Resume</title>
 	<meta charset="utf-8">
-
-	<link rel="stylesheet" type="text/css" href="stylesheet.css" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Matt Flynn - Microsoft 365 Solutions Engineer specializing in SharePoint Online and Power Platform.">
+	<title>Matt Flynn | Microsoft 365 Solutions Engineer</title>
+	<link rel="stylesheet" href="stylesheet.css">
 </head>
-
 <body>
-
-	<div class="header">
-
-		<div class="topheadcontainer">
-			<div class="dropdown" align="left">
-				<button class="dropbtn">Links</button>
-
+	<header class="site-header">
+		<div class="header-top">
+			<div class="dropdown">
+				<button class="dropbtn" type="button" aria-label="Open external links">Links</button>
 				<div class="dropdown-content">
 					<a href="https://devancile.github.io/personalsite/">Personal Site</a>
 					<a href="https://www.linkedin.com/in/matt-flynn-41229210/">LinkedIn</a>
-					<a href="mailto:mgf8227@gmail.com">Email</a>
-					<a href="http://greenandhipp.com/">Green&HipP</a>
-
+					<a href="mailto:mgf8227@outlook.com">Email</a>
+					<a href="http://greenandhipp.com/">Green&amp;HipP</a>
 				</div>
 			</div>
-
-			<img src="profile.JPG" alt="Profile Picture" width="191" height="133" align="right">
+			<img class="profile-picture" src="profile.JPG" alt="Profile picture of Matt Flynn">
 		</div>
 
-		<div class="bottomheadcontainer">
+		<div class="header-intro">
 			<h1>Matt Flynn</h1>
-			<h2>Resume</h2>
+			<p class="headline">Microsoft 365 Solutions Engineer | SharePoint Online | Power Platform</p>
 		</div>
 
-		<table id="tbl">
-			<tr>
-				<th><a href="#experience">Experience</a></th>
-				<th><a href="#education">Education</a></th>
-				<th><a href="#honors">Honors</a></th>
-				<th><a href="#skills">Skills</a></th>
-				<th><a href="#extracur">Extracurriculars</a></th>
-			</tr>
-		</table>
+		<nav class="section-nav" aria-label="Resume sections">
+			<a href="#experience">Experience</a>
+			<a href="#education">Education</a>
+			<a href="#honors">Honors</a>
+			<a href="#skills">Skills</a>
+			<a href="#extracurriculars">Extracurriculars</a>
+		</nav>
+	</header>
 
-	</div>
+	<main class="resume-content">
+		<section class="content-section summary" aria-labelledby="summary-heading">
+			<h2 id="summary-heading">Professional Summary</h2>
+			<p>Microsoft 365 Solutions Engineer with 8+ years of experience designing, administering, and modernizing enterprise SharePoint Online and Power Platform solutions. Specializes in PowerShell automation, SharePoint governance, Power Platform application development, ALM, and enterprise migrations. Proven track record of delivering scalable solutions, optimizing enterprise infrastructure, and generating measurable cost savings through automation and platform modernization.</p>
+		</section>
 
-	<div id="resume">
+		<section class="content-section" id="experience" aria-labelledby="experience-heading">
+			<h2 id="experience-heading">Professional Experience</h2>
 
-		<article>
-			<div class="experience">
-				<h2 class="head">Professional Experience</h2>
-				<div>
-					<ul style="list-style: none;">
-						<li><strong>M365 Product Lead / SharePoint & Power Platform SME</strong></li>
-						<li><em> Regal Rexnord (Previously Altra Motion) - Milwaukee, WI </em></li>
-						<li>March 2022 – Present</li>
-					</ul>
-				</div>
-				<ul>
-					<em><strong>Microsoft 365 & Power Platform Architecture, Governance, and Delivery</strong></em>
+			<article class="job">
+				<header class="job-header">
+					<div>
+						<h3>IT Infrastructure Product Lead (M365 SharePoint &amp; Power Platform)</h3>
+						<p class="employer">Regal Rexnord (Previously Altra Motion)</p>
+					</div>
+					<p class="job-dates">2022 &ndash; Present</p>
+				</header>
+				<ul class="accomplishments">
+					<li><strong>Enterprise Microsoft 365 Architecture &amp; Governance:</strong> Lead enterprise architecture, administration, governance, and lifecycle management of Microsoft 365, SharePoint Online, Power Platform, and Microsoft Copilot technologies, establishing standards for security, provisioning, ownership, storage, capacity, and application development.</li>
+					<li><strong>SharePoint Online Automation &amp; Storage Optimization:</strong> Engineered enterprise-scale PowerShell and Power Automate solutions to identify Microsoft 365 group-connected SharePoint sites, retrieve site ownership, and automate governance communications across <strong>10,000+ sites</strong>. Developed PowerShell scripts to optimize version history, reclaiming approximately <strong>30 TB of SharePoint storage</strong> and avoiding additional storage costs.</li>
+					<li><strong>SharePoint Lifecycle Management &amp; Archival:</strong> Developed PowerShell automation to identify and archive SharePoint Online sites inactive for 18+ months, archiving approximately <strong>11 TB of SharePoint content</strong> while reducing active storage consumption and improving enterprise site lifecycle management.</li>
+					<li><strong>SharePoint Governance &amp; Compliance:</strong> Leveraged SharePoint Advanced Management and ShareGate to identify ownerless and noncompliant SharePoint sites, remediate ownership gaps, and archive sites failing established governance requirements, strengthening enterprise security, accountability, and compliance.</li>
+					<li><strong>Power Platform Center of Excellence &amp; ALM:</strong> Established Power Platform Center of Excellence (CoE) governance and application lifecycle management (ALM) practices across Development, QA, and Production environments, implementing environment strategies, security groups, Dataverse security roles, deployment pipelines, and controlled solution promotion.</li>
+					<li><strong>Power Platform Administration &amp; Capacity Management:</strong> Govern enterprise Power Platform environments, managing Dataverse storage, AI Builder, Copilot Studio, licensing, and Copilot Credit consumption through capacity monitoring, usage forecasting, security controls, and cost-management strategies.</li>
+					<li><strong>Power Platform Solution Development:</strong> Architect and develop business applications using Power Apps, Power Automate, Dataverse, and Power BI, modernizing engineering, supplier, IT, and operational workflows. Delivered solutions including a Model Shop &amp; 3D Printing application that eliminated approximately <strong>$10,000 in annual third-party software costs</strong>.</li>
+					<li><strong>Enterprise Migration &amp; Modernization:</strong> Lead SharePoint and Power Platform modernization initiatives supporting mergers, acquisitions, divestitures, and tenant consolidation. Coordinated migration of <strong>four legacy SharePoint 2010/2013 environments</strong> to SharePoint Online, modernizing InfoPath forms and workflows using Power Apps and Power Automate.</li>
+					<li><strong>PowerShell Automation &amp; Tenant Separation:</strong> Developed advanced PowerShell automation for large-scale Microsoft 365 administration, SharePoint migrations, permission remediation, tenant separation, reporting, and data transformation, supporting complex organizational restructuring and enterprise security requirements.</li>
+					<li><strong>Copilot Studio &amp; Enterprise AI Governance:</strong> Establish governance frameworks for Copilot Studio agents and AI-powered solutions, including intake, licensing, environment placement, security, ownership, lifecycle management, and credit-consumption controls.</li>
+					<li><strong>Microsoft 365 Copilot Adoption &amp; Analytics:</strong> Lead Copilot adoption initiatives in collaboration with Microsoft and Cyclotron, coordinating persona-based training, Champions community activities, office hours, and user enablement. Measure adoption and business value through Microsoft 365 Copilot reporting, Viva Insights, Power BI, surveys, and assisted-hours metrics.</li>
+					<li><strong>Business Solution Strategy &amp; Enablement:</strong> Develop application intake and prioritization frameworks to evaluate business value, implementation effort, licensing, security, and long-term supportability. Contribute to enterprise AI learning resources and self-service training to accelerate adoption of Microsoft 365 and Power Platform technologies.</li>
 				</ul>
-				<ul>
+			</article>
 
-					<li>
-						Designed and implemented enterprise SharePoint Online and Power Platform governance, including an 18-month inactivity archival process, site ownership reviews, modern versioning strategy, and standardized intake workflows for SharePoint site provisioning.
-					</li>
-					<li>Established Power Platform Center of Excellence (CoE) and environment-based ALM strategy (Development, QA, Production), aligning solutions to productivity vs. enterprise-grade use cases across multiple teams.
-					</li>
-					<li>
-						Implemented licensing and request intake processes for Copilot Studio, Power Apps Premium, and Power Automate Premium, ensuring cost control, compliance, and scalable adoption.
-					</li>
+			<article class="job">
+				<header class="job-header">
+					<div>
+						<h3>Technology Analyst</h3>
+						<p class="employer">John Deere - Kernersville, NC</p>
+					</div>
+					<p class="job-dates">02/2018 &ndash; 2022</p>
+				</header>
+				<ul class="accomplishments">
+					<li><strong>Development &amp; Automation:</strong> Designed, developed, and administered enterprise SharePoint environments across multiple manufacturing facilities, managing site architecture, permissions, security, applications, and business workflows.</li>
+					<li>Developed business process automation using Power Apps, Power Automate, and Alteryx, replacing manual processes with digital forms, approval workflows, and automated data transformation.</li>
+					<li>Designed and delivered Power BI dashboards and analytical solutions using DAX, SQL, and enterprise data modeling to support operational reporting and business decision-making.</li>
+					<li>Collaborated with leadership and cross-functional teams to establish Microsoft 365 strategies, identify automation opportunities, and deliver scalable business solutions.</li>
+					<li>Developed Microsoft 365 training resources and best practices to support SharePoint, Teams, and OneDrive adoption across the organization.</li>
 				</ul>
+			</article>
 
-				<ul>
-					<em><strong>Power Platform Solution Development & ROI</strong></em>
+			<article class="job">
+				<header class="job-header">
+					<div>
+						<h3>EDI Coordinator</h3>
+						<p class="employer">John Deere - Kernersville, NC</p>
+					</div>
+					<p class="job-dates">07/2014 &ndash; 01/2018</p>
+				</header>
+				<ul class="accomplishments">
+					<li>Coordinated Electronic Data Interchange (EDI) partner onboarding and processes from purchase requisition to final payment.</li>
+					<li>Managed EDI training, root cause analyses, and process improvements for Supply Management, Accounts Payable, SAP Analysts, Information Technology, and Logistics teams.</li>
+					<li>Maintained EDI trading partner relationships and managed business process requirements, web products, and performance standards.</li>
+					<li>Developed, tested, and modified EDI transmissions (820 Remittance, 810 Invoice, 856 Advance Ship Notice, 830 Forecast, and 850 Purchase Order) within SAP.</li>
+					<li>Reviewed OpenText (VAN) contracts and conducted annual needs analyses to identify opportunities to improve EDI program performance.</li>
+					<li>Implemented and maintained the Active Intelligence system to improve processes and prevent defective data from entering the ERP system.</li>
+					<li>Implemented SAP Supplier Corrective Action (SCAR) processes for the Deere-Hitachi Specialty Products facility in Langley, British Columbia.</li>
+					<li>Performed supplier EDI performance metrics and trend analysis; reduced the inbound error rate from <strong>7.5% to 3.5% in 2016</strong> in collaboration with non-compliant trading partners.</li>
+					<li>Trained a new EDI Coordinator to carry out role responsibilities and day-to-day activities.</li>
 				</ul>
-				<ul>
+			</article>
 
-					<li>
-						Developed a Power App–based intake and prioritization framework to assess business value vs. delivery cost, supported by a Power BI dashboard to visualize effort, value, and resource impact for incoming app requests.
-					</li>
-					<li>Built multiple production Power Apps with Dataverse backends, including:
-						<ul>
-							<li>
-								Model Shop & 3D Printing app, saving ~$10,000 by replacing a third-party vendor solution.
-							</li>
-							<li>
-								Engineering Lab Request app for material changes.
-							</li>
-							<li>
-								Supplier Deviation management app.
-							</li>
-							<li>
-								Engineering Programming Code change app with Power BI reporting.
-							</li>
-						</ul>
-					</li>
-					<li>
-						Delivered solutions using Power Apps, Power Automate, Dataverse, and Power BI, following enterprise ALM and governance standards.
-					</li>
+			<article class="job">
+				<header class="job-header">
+					<div>
+						<h3>Business Development Manager</h3>
+						<p class="employer">Inther Integrated Systems - Charlotte, NC</p>
+					</div>
+					<p class="job-dates">08/2013 &ndash; 07/2014</p>
+				</header>
+				<ul class="accomplishments">
+					<li>Conducted market research to source potential business partners and suppliers.</li>
+					<li>Identified customer business requirements and performed needs analyses.</li>
+					<li>Prepared and presented budgets and business proposals to potential customers.</li>
+					<li>Analyzed warehouse order profiles and developed cost-benefit ratios for equipment, supplies, and service applications.</li>
+					<li>Represented Inther Integrated Systems products and services at national and regional trade shows.</li>
 				</ul>
-				<ul>
-					<em><strong>M365 Migration, M&A, and Tenant Separation</strong></em>
-				</ul>
-				<ul>
-					<li>Led SharePoint and Power Platform efforts during multiple acquisitions, migrating SharePoint content using ShareGate and transitioning Power Apps and Power Automate flows into the enterprise Power Platform tenant.
-					</li>
+			</article>
+		</section>
 
-					<li>Architected and deployed Power Platform Data Pipelines to automate the high-volume ingestion and migration of legacy data into Dataverse.</li>
-
-					<li>Authored user documentation and provided hands-on support for Power App and flow import, reconnection, and environmental alignment.</li>
-					<li>Supported divestiture initiatives by developing advanced PowerShell scripts to:
-						<ul>
-							<li>Identify and isolate divesting company SharePoint sites, libraries, and content.</li>
-							<li>Update permissions across SharePoint Online and Teams-connected sites to separate conveying and retained users.</li>
-							<li>Filter and migrate large libraries based on complex business rules.</li>
-						</ul>
-					</li>
-					<li>Coordinated and executed migration of four SharePoint 2010/2013 on-prem environments to SharePoint Online, including stakeholder coordination, site redesign, and rebuilding InfoPath forms and workflows using Power Apps and Power Automate.</li>
-				</ul>
-				<ul>
-					<em><strong>Enablement & Adoption</strong></em>
-				</ul>
-				<ul>
-				<li>Implemented Microsoft 365 Learning Paths for SharePoint and M365 applications.</li>
-				<li>Extended learning content with Power Platform–focused training, including Microsoft Learn paths, external resources, and quick “how-to” guides to accelerate user adoption and reduce support overhead.</li>
-				<li>Supported Microsoft 365 Copilot rollout by tracking adoption and business impact, reporting assisted hours (time saved) and estimated cost savings to leadership.	
-				</li>             
-			</ul>
-			<hr>
-				<div>
-					<ul style="list-style: none;">
-						<li><strong>Technology Analyst</strong></li>
-						<li><em> John Deere | Hitachi - Kernersville, NC </em></li>
-						<li>February 2018 – Present</li>
-					</ul>
-				</div>
-				<ul>
-					<em><strong>Development/Automation</strong></em>
-				</ul>
-
-				<ul>
-					<li>
-						Collaborate and present to the Deere-Hitachi leadership team as it relates to SharePoint and Microsoft 365 strategy and vision.
-					</li>
-					<li>
-						Design, develop and maintain Deere-Hitachi’s SharePoint organizational platform (sites, applications, workflows, security) across all factory locations.
-					<li>
-						Deep understanding of SharePoint user permissions and Active Directory groups as it relates to security and access throughout the SharePoint enterprise.
-					</li>
-					<li>
-						Develop and implement Microsoft 365 educational services (navigation, how-to, and best practices for One Drive, Teams and SharePoint).
-					</li>
-					<li>
-						Automate manual, repetitive tasks with software such as AlteryX, Microsoft Power Apps and Power Automate through all project phases including discovery, definition, build, test and deploy including but not limited to:
-						<ul>
-							<li>
-								Transition from paper processes to digital forms.
-							</li>
-							<li>
-								Develop complex approval workflows and notifications.
-							</li>
-							<li>
-								Develop data management processes to transform data from one shape into another to be prepared for analysis.
-							</li>
-						</ul>
-					</li>
-				</ul>
-				<ul>
-					<em><strong>Analytics</strong></em>
-				</ul>
-				<ul>
-					<li>Clean, prep, and model enterprise data to provide high-quality, relevant analytics content. </li>
-					<li>Define and develop efficient data models (unify information from disparate sources) for requested reports and develop visualizations/dashboards utilizing Power BI. </li>
-					<li>Create DAX Formulas and SQL scripts for optimized queries across large volumes of data within Power BI desktop. </li>
-					<li>Conduct information interviews with key stakeholders to find analytics business value. </li>
-					<li>Field ad hoc data and analytics requests, delivering and communicating solutions quickly. </li>
-					<li> Test and validate data sets, reports, and dashboards using a variety of analytics tools. </li>
-					<li>Ability to manage multiple project requests in an Agile work environment. </li>
-					<li>Assist ACE (Analytic Center of Excellence) team members with developing best practices for building interactive dashboards for sharing across the organization; ensure visualizations can be used intuitively by business leaders to gain
-						insights that drive strategic decision-making. </li>
-					<li>Knowledgeable in Python (and statistical packages) for importing data, data transformation and data visualization. </li>
-
-
-				</ul>
-				<hr>
-
-				<div>
-					<ul style="list-style: none;">
-						<li><strong>EDI Coordinator </strong></li>
-						<li><em> John Deere | Hitachi - Kernersville, NC </em></li>
-						<li>July 2014 – January 2018</li>
-					</ul>
-				</div>
-
-				<ul>
-					<li>
-						Coordinate Electronic Data Interchange (EDI) partner onboarding and EDI
-						processes from purchase requisition to final payment.
-					</li>
-					<li>
-						Provide and manage EDI training, root cause analyses, and process
-						improvements to Supply Management, Accounts Payable, SAP Analysts (Systems,
-						Applications, Products in Data Processing), Information Technologists, and
-						Logistics teams at all factories partnered with the John Deere-Hitachi EDI
-						process and solution management.
-					</li>
-					<li>
-						Maintain new and existing EDI trading partner collaborations and company
-						relationships; manage business process requirements, web products, and
-						performance standard improvements.
-					</li>
-					<li>
-						Develop, test and modify EDI transmissions (820
-						Remittance, 810 Invoice, 856 Advance Ship Notice, 830 Forecast, and 850
-						Purchase Order) within the SAP environment.
-					</li>
-					<li>
-						Review OpenText (VAN) contracts to assess if current services meet EDI business needs (e.g., EDI transmission rates and plans).
-					</li>
-					<li>
-						Conduct yearly needs analysis on Deere-Hitachi EDI program; identify new
-						functionalities or processes to achieve optimal performance.
-					</li>
-					<li>
-						Execute the proposal, design, development, testing, and implementation
-						of a third party software, "Active Intelligence"; manage and maintain the
-						Active Intelligence system to ensure continued process improvement while
-						restricting defective data from entering the Enterprise Resource Planning
-						(ERP) system.
-					</li>
-					<li>
-						Implement SAP Supplier Corrective Action “SCAR” processes for the
-						Deere-Hitachi Specialty Products facility (Langley, British Columbia).
-					</li>
-					<li>
-						Perform weekly and monthly metrics and trend analysis of supplier EDI
-						performance.
-					</li>
-
-					<li>
-						Calendar year 2016, reduced inbound error rate from 7.5% to 3.5% in
-						collaboration with non-compliant EDI trading partners.
-					</li>
-					<li>
-						Train new EDI Coordinator to carry out all job responsibilities and day-to-day activities of the EDI Coordinator role.
-					</li>
-				</ul>
-				<hr />
-				<div>
-					<ul style="list-style: none;">
-						<li><strong>Business Development Manager </strong></li>
-						<li><em> Inther Integrated Systems - Charlotte, NC </em></li>
-						<li>August 2013 – July 2014</li>
-					</ul>
-				</div>
-
-				<ul>
-					<li>
-						Conduct market research to aid in sourcing potential business partners and suppliers.
-					</li>
-					<li>
-						Identify customer business requirements and perform needs analyses.
-					</li>
-					<li>
-						Prepare and present budget and business proposals to potential customers.
-					</li>
-					<li>
-						Collaboratively analyze warehouse data order profiles and create
-						cost-benefit ratios of equipment, supplies, or service applications.
-					</li>
-					<li>
-						Represent Inther Integrated Systems products and services at national and
-						regional trade shows.
-					</li>
-				</ul>
-				<hr />
-				<div>
-					<ul style="list-style: none;">
-						<li><strong>Outside Sales</strong></li>
-						<li><em> Fastenal Company - Winston-Salem, NC </em></li>
-						<li>July 2009 – December 2011</li>
-					</ul>
-				</div>
-
-				<ul>
-					<li>
-						Actively conducted sales calls, meetings, presentations and support for
-						customer accounts and prospects in the industrial industry.
-					</li>
-					<li>
-						Provided excellent customer service and problem solving solutions for
-						customer accounts.
-					</li>
-					<li>
-						Managed account collections, maintained and grew customer inventory
-						programs.
-					</li>
-					<li>
-						Oversaw purchasing/procurement, shipping/receiving, scheduled routing and
-						deliveries.
-					</li>
-				</ul>
-				<hr />
-				<div>
-					<ul style="list-style: none;">
-						<li><strong>Human Resource Generalist Intern </strong></li>
-						<li><em> Oak-Bark Corporation - Wilmington, NC </em></li>
-						<li>May 2008 – July 2008</li>
-					</ul>
-				</div>
-
-				<ul>
-					<li>
-						Assist with daily operations of the Human Resource office.
-					</li>
-					<li>
-						Maintain employee files and the department filing system.
-					</li>
-					<li>
-						Prepare and update employee performance appraisal systems and company
-						policy manuals; review/update employee job descriptions.
-					</li>
-					<li>
-						Review and incorporate EEOC laws and regulations into company policies.
-					</li>
-					<li>
-						Develop and propose new pay range scales and business code of ethics for
-						organization.
-					</li>
-				</ul>
-				<hr />
-				<div>
-					<ul style="list-style: none;">
-						<li><strong>Front End Supervisor</strong></li>
-						<li><em>Lowes Foods, Inc - Wilmington &amp; Winston-Salem, NC</em></li>
-						<li>May 2004 – May 2008</li>
-					</ul>
-				</div>
-
-				<ul>
-					<li>
-						Supervise staff of eight and ensure consistent operational flow on the
-						front end of the store.
-					</li>
-					<li>
-						Demonstrate excellent customer relation skills when addressing customer
-						needs and complaints.
-					</li>
-					<li>
-						Observe and train new hired cashiers and service clerks.
-					</li>
-				</ul>
-		</article>
-	</div>
-	<article>
-		<div class="education">
-			.<h2 class="head" id="education">Education</h2>
-			<!-- <ul id="education"; style="list-style: none;">
-    <a href="https://uncw.edu/">
-      <li>UNCW</li>
-    </a>
-
-    <a href="https://uncw.edu//">
-      <li>UNCW</li>
-    </a>
-    <li></li>
-	  <li> -->
-
-			<div>
-				<ul style="list-style: none;">
-					<li><strong>International Business School Alliance</strong></li>
-					<li>University of North Carolina Wilmington, Hochschule Bremen University of
-						Applied Sciences</li>
-					<li>MBA – International Supply Chain and Logistics – 2013; GPA 3.7
-						(Magna Cum Laude)</li>
-				</ul>
+		<section class="content-section" id="education" aria-labelledby="education-heading">
+			<h2 id="education-heading">Education</h2>
+			<div class="education-list">
+				<article class="education-item">
+					<h3>MBA, International Supply Chain &amp; Logistics</h3>
+					<p>International Business School Alliance - University of North Carolina Wilmington / Hochschule Bremen University of Applied Sciences</p>
+				</article>
+				<article class="education-item">
+					<h3>BS, Business Administration - Human Resources</h3>
+					<p>University of North Carolina Wilmington</p>
+				</article>
+				<article class="education-item">
+					<h3>BA, Psychology</h3>
+					<p>University of North Carolina Wilmington</p>
+				</article>
 			</div>
+		</section>
 
-
-			<div>
-				<ul style="list-style: none;">
-					<li><strong>University of North Carolina Wilmington</strong></li>
-					<li>Cameron School of Business, BS in
-						Business Administration
-						Human Resources – 2008; GPA 3.5</li>
-					<li>College of Arts and Sciences, BA in
-						Psychology – 2008; GPA 3.7 </li>
-				</ul>
-			</div>
-	</article>
-	</div>
-	<div class="honors">
-		<article>
-			<h2 class="head">Honors</h2>
-			<ul id="honors">
+		<section class="content-section" id="honors" aria-labelledby="honors-heading">
+			<h2 id="honors-heading">Honors</h2>
+			<ul class="simple-list">
 				<li>International MBA-Student Award for Highest Achievement (International Logistics and Supply Chain Management) - 2013</li>
 				<li>Kappa Sigma National Scholarship-Leadership Awards - 2006 &amp; 2007</li>
-				<li>Psi Chi Psychology Honors Society, Order of Omega Honors Fraternity,
-					Gamma Sigma Alpha Honors Fraternity</li>
-				<li>Dean’s List – UNCW</li>
+				<li>Psi Chi Psychology Honors Society, Order of Omega Honors Fraternity, Gamma Sigma Alpha Honors Fraternity</li>
+				<li>Dean's List - UNCW</li>
 				<li>UNCW Distinguished Service Award</li>
 				<li>Eagle Scout</li>
 			</ul>
-		</article>
-	</div>
-	<article>
-		<div class="skills">
-			<h2 class="head">Skills</h2>
-			<ul id="skills">
-<p>
-		<strong>Interpersonal and Teamwork </strong>
-</p>
-				<li>Outstanding written and verbal communication skills- make the complex simple.</li>
-				<li>Proven ability to handle multiple tasks simultaneously, meet deadlines, effectively manage priorities, and communicate progress to stake holders. </li>
-				<li>Self-Starter, works well independently (remote) and demonstrates initiative.</li>
-				<li> Demonstrates & applies high analytical ability.</li>
-				<li>Ability to work in a team environment and work across, up and down an organization.</li>
-				<li> Proven ability to work with dynamically diverse groups of people while earning an International MBA in Bremen, Germany alongside peers from ten different countries.</li>
+		</section>
 
-				<p>
-						<strong>Technical</strong>
-				</p>
-				<li>Proficient in Microsoft (MS) Power Platform. </li>
-				<ul><li>
-PowerApps, Power Automation, Power BI (DAX and DAX Studio), and various MS 365 applications (e.g., Forms, Project, Teams, Planner, Sway).</li></ul>
-			<li>Knowledge of Python and SQL Query for complex data analysis.</li>
-			<li>Proficient in SharePoint Development</li>
-			<ul><li>Designer (2013), SharePoint InfoPath (2013), and various Microsoft 365 applications (e.g., Forms, Project, Teams, Planner, Web Apps, Sway etc.).</li></ul>
-			<li>Web Development (intermediate):  HTML5, CSS3, Bootstrap 4, JavaScript.</li>
-				<li>Proficient in Microsoft Word, Excel (VBA, Macros, Solver), PowerPoint, Access, MS Project</li>
-				<li>Proven ability to carry out organizational projects from defining, planning, execution, control, and closure.</li>
-			<ul><li>Knowledgeable in Project Management PMBOK-6 tools and methodologies.</li></ul>
-			<li>Strong qualitative research skills; Master Thesis – “Social Media and the Effects on Supply Chain Resiliency”.</li>
+		<section class="content-section" id="skills" aria-labelledby="skills-heading">
+			<h2 id="skills-heading">Skills</h2>
+			<div class="skill-grid">
+				<article class="skill-card">
+					<h3>Microsoft 365 &amp; SharePoint</h3>
+					<p>SharePoint Online Administration &amp; Development, SharePoint Advanced Management (SAM), Microsoft Teams, Microsoft Entra ID, Site Lifecycle Management, Permissions &amp; Security, Storage Optimization, ShareGate, Tenant Migration &amp; Consolidation.</p>
+				</article>
+				<article class="skill-card">
+					<h3>Power Platform &amp; Dataverse</h3>
+					<p>Power Apps (Canvas), Power Automate, Power BI (DAX), Power Fx, Dataverse, Environment Administration, Security Roles, Data Loss Prevention (DLP), Center of Excellence (CoE), Application Lifecycle Management (ALM), Managed/Unmanaged Solutions, Deployment Pipelines.</p>
+				</article>
+				<article class="skill-card">
+					<h3>Automation &amp; Development</h3>
+					<p>PowerShell, PnP PowerShell, Microsoft Graph, SharePoint Online Management Shell, JavaScript, HTML5, CSS3, SQL, Python, Alteryx Designer.</p>
+				</article>
+				<article class="skill-card">
+					<h3>Microsoft Copilot &amp; AI</h3>
+					<p>Microsoft 365 Copilot, Copilot Studio, AI Governance, Agent Lifecycle Management, AI Builder, Copilot Credit Management, Adoption Analytics, Viva Insights.</p>
+				</article>
+				<article class="skill-card">
+					<h3>Development Tools &amp; Platforms</h3>
+					<p>GitHub, Git, Visual Studio Code, ServiceNow.</p>
+					<p class="in-development"><strong>In development:</strong> SharePoint Framework (SPFx), React &amp; TypeScript.</p>
+				</article>
+			</div>
+		</section>
 
+		<section class="content-section" id="extracurriculars" aria-labelledby="extracurriculars-heading">
+			<h2 id="extracurriculars-heading">Extracurriculars and Interest</h2>
+			<ul class="simple-list">
+				<li>Listening to music and podcasts.</li>
+				<li>Reading and staying up to date on technology and innovation.</li>
+				<li>Web design and development, continuing to develop websites and enhance current skills.</li>
+				<li>Skiing, learning to sail, and enjoying a bike ride or run.</li>
 			</ul>
-	</article>
-	</div>
-	<div class="extra">
-		<article>
-			<h2 class="head">Extracurriculars and Interest</h2>
-			<ul id="extracur">
-				<li>Web design and development
-					<ul>
-						<li>
-							Continue to develop websites to further enhance my current skills and abilities
-						</li>
-					</ul>
-				</li>
-				<li>
-					Listening to music and podcasts
-				</li>
-				<li>
-					Reading and staying up-to-date on technology and innovation
-				</li>
+		</section>
+	</main>
 
-				<li>Love to Ski, learning to sail and always up for a bike ride or run</li>
-			</ul>
-		</article>
-	</div>
-	</div>
-
-	<div class="footer">
+	<footer class="site-footer">
 		<p>Matt Flynn - Resume</p>
-	</div>
-
+	</footer>
 </body>
-
-
 </html>
